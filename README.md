@@ -11,15 +11,11 @@ This repository contains my self-learning assignments for **Programming Through 
 * **Repository URL:** https://github.com/[your-username]/[your-repo-name]
 
 ## Assignment Index
-AI-Assisted Debugging (Syntax, Logic & Loops)
+1.AI-Assisted Debugging (Syntax, Logic & Loops)
 assignment1_a.c — Fixes missing semicolon and & operator in scanf
 assignment1_b.c — Fixes = vs >= conditional logic error
 assignment1_c.c — Fixes infinite while loop (count++ to count--)
-Basic File Handling (assignment2.c) — Writes and reads a single student record using student.txt
-Multiple Records File Handling (assignment3.c) — Stores and displays 3 student records in class_records.txt using a loop
-GitHub Version Control — Repository setup, file organization, and documentation via README.md
-AI Code Documentation (assignment5.c) — Line-by-line commented version of the multi-record file handling program
-## Compilation & Execution
-```bash
-gcc file_single_record.c -o file_single_record
-./file_single_record
+2.Basic File Handling (assignment2.c) — Writes and reads a single student record using student.txt
+3.Multiple Records File Handling (assignment3.c) — Stores and displays 3 student records in class_records.txt using a loop
+4.GitHub Version Control — Repository setup, file organization, and documentation via README.md
+5.AI Code Documentation (assignment5.c) — Line-by-line commented version of the multi-record file handling program.
