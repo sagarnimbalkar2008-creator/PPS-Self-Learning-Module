@@ -10,14 +10,15 @@ This repository contains my self-learning assignments for **Programming Through 
 * **Academic Year:** 2026–2027
 * **Repository URL:** https://github.com/[your-username]/[your-repo-name]
 
-## Repository Files
-* `debug_syntax.c` – Fixing missing statement terminators and pointer address operators (`&`) in `scanf`.
-* `debug_logic.c` – Resolving assignment (`=`) vs. relational comparison (`>=`) bugs in conditional statements.
-* `debug_loop.c` – Fixing infinite `while` loop conditions by correcting loop counter updates.
-* `file_single_record.c` – Writing and reading single-entry text files using `fopen`, `fprintf`, `fgets`, and `fclose`.
-* `file_multiple_records.c` – Storing and retrieving multiple structured records using `for` and `while` loops.
-* `file_documented.c` – Fully commented version of multi-record file I/O generated with AI assistance.
-
+## Assignment Index
+AI-Assisted Debugging (Syntax, Logic & Loops)
+assignment1_a.c — Fixes missing semicolon and & operator in scanf
+assignment1_b.c — Fixes = vs >= conditional logic error
+assignment1_c.c — Fixes infinite while loop (count++ to count--)
+Basic File Handling (assignment2.c) — Writes and reads a single student record using student.txt
+Multiple Records File Handling (assignment3.c) — Stores and displays 3 student records in class_records.txt using a loop
+GitHub Version Control — Repository setup, file organization, and documentation via README.md
+AI Code Documentation (assignment5.c) — Line-by-line commented version of the multi-record file handling program
 ## Compilation & Execution
 ```bash
 gcc file_single_record.c -o file_single_record
